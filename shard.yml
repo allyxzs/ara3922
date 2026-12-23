@@ -1,0 +1,10 @@
+name: ara3922
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Card Habits Coach — hands-on coach for credit card with weekly challenges and progress tracking (ARA 3922, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3922:
+    main: src/main.cr
